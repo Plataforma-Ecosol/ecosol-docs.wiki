@@ -1,16 +1,17 @@
 # Sprints
 
-Sprints de 2 semanas. Feriados considerados no calendário: 12/10, 02/11 e 20/11.
+Sprints de 2 semanas, com os feriados de 12/10, 02/11 e 20/11 considerados no calendário. As sprints estão agrupadas nas releases do [Plano do Projeto](Plano-do-Projeto).
 
-| Sprint | Período | Situação |
-| --- | --- | --- |
-| MVP | 22/07 a 21/09/2026 | Concluída |
-| Sprint 1 | 28/09 a 09/10/2026 | Concluída |
-| Sprint 2 | 13/10 a 23/10/2026 | Concluída |
-| Sprint 3 | 26/10 a 06/11/2026 | Concluída |
-| Sprints 4, 5 e 6 | 09/11 a 18/12/2026 | Planejadas a partir do levantamento com a Casa Azul |
+| Release | Sprint (A4) | Sprint no quadro | Período | Situação |
+| --- | --- | --- | --- | --- |
+| R1 · MVP | Sprint R1 | MVP | 22/07 a 21/09/2026 | Concluída |
+| R2 · Homologação e identidade visual | Sprint 1R2 | Sprint 1 | 28/09 a 09/10/2026 | Concluída |
+| R2 · Homologação e identidade visual | Sprint 2R2 | Sprint 2 | 13/10 a 06/11/2026 | Concluída |
+| R3 · Área da equipe e Saiba mais | Sprint 1R3 | Sprint 3 | 16/11 a 27/11/2026 | Planejada |
 
-O histórico completo de cada sprint está no quadro, com o filtro `sprint:"Sprint N" status:Concluído`.
+O histórico de cada sprint está nos quadros, com o filtro `sprint:"Sprint N" status:DONE`.
+
+> **Renumeração (14/11/2026):** os períodos que antes se chamavam Sprint 2 (13/10 a 23/10) e Sprint 3 (26/10 a 06/11) viraram uma única Sprint 2. A sprint que começa em 16/11 passou a se chamar Sprint 3. As antigas Sprints 4, 5 e 6 foram apagadas.
 
 ## MVP (22/07 a 21/09/2026)
 
@@ -33,16 +34,15 @@ Objetivo: aplicar os pedidos da reunião de alinhamento com a Casa Azul e public
 - Link "Área da equipe" na home.
 - Promoção da `staging` para a `main`.
 
-## Sprints 2 e 3
+## Sprint 2 (13/10 a 06/11/2026)
 
-Ver o histórico no quadro. Na Sprint 3, o quadro saiu do Trello e foi para o GitHub Projects (04/11/2026), e o documento de base legal, retenção e direitos dos titulares (LGPD) entrou em revisão.
+Objetivo: consolidar a Release 2.
 
-## Sprints 4 a 6 (09/11 a 18/12/2026)
+- Rascunho do documento de base legal, retenção e direitos dos titulares (LGPD), que segue em revisão na Sprint 3 (ecosol-backend #35).
+- Migração do quadro do Trello para o GitHub Projects (04/11/2026).
 
-Prioridades da Casa Azul ainda abertas:
+## Sprint 3 (16/11 a 27/11/2026)
 
-1. E-mail de confirmação de cadastro.
-2. Etapas de formação em ES por pessoa e aptidão do coletivo.
-3. E-mail quando o coletivo ficar apto.
+Objetivo: entregar a Release 3, com o relatório de coletivos para a equipe, o "Saiba mais" em subgrupos editável pelo Admin e a publicação em produção.
 
-Também estão no topo do backlog: dois bugs de acessibilidade e de resolução do mapa, o registro de contatos e da etapa de cadastro dos coletivos e o Spike de login do Admin valendo na página Next.
+As tarefas, os responsáveis e as dependências estão em [Plano do Projeto](Plano-do-Projeto) e na coluna TO DO dos quadros.

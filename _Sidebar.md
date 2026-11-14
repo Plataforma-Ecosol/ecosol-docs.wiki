@@ -6,9 +6,11 @@
 
 **Planejamento**
 
+- [Plano do Projeto](Plano-do-Projeto)
 - [Processo Scrum](Processo-Scrum)
 - [Sprints](Sprints)
-- [Quadro Scrum](https://github.com/orgs/Plataforma-Ecosol/projects/1)
+- [Quadro backend](https://github.com/orgs/Plataforma-Ecosol/projects/2)
+- [Quadro frontend](https://github.com/orgs/Plataforma-Ecosol/projects/3)
 
 **Produto e arquitetura**
 
@@ -26,3 +28,4 @@
 **Documentos**
 
 - [Documentação técnica](https://github.com/Plataforma-Ecosol/ecosol-docs/tree/main/docs/documentacao-tecnica)
+- [Especificação dos requisitos](https://github.com/Plataforma-Ecosol/ecosol-docs/tree/main/docs/especificacao-requisitos)

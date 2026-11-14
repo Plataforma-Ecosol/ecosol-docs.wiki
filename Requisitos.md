@@ -1,6 +1,6 @@
 # Requisitos
 
-A especificação completa (19 requisitos funcionais, 24 não funcionais e 14 regras de negócio) está na [documentação técnica](https://github.com/Plataforma-Ecosol/ecosol-docs/tree/main/docs/documentacao-tecnica), seção 1.3. Esta página resume o essencial.
+A lista completa (22 requisitos funcionais, 24 não funcionais e 14 regras de negócio) está na [documentação técnica](https://github.com/Plataforma-Ecosol/ecosol-docs/tree/main/docs/documentacao-tecnica), seção 1.3. As histórias de usuário (HU01 a HU23), os casos de uso e a matriz de rastreabilidade estão na [especificação dos requisitos](https://github.com/Plataforma-Ecosol/ecosol-docs/tree/main/docs/especificacao-requisitos). Esta página resume o essencial.
 
 ## Funcionais, por perfil
 
@@ -18,6 +18,14 @@ A especificação completa (19 requisitos funcionais, 24 não funcionais e 14 re
 - Entrar e sair da área administrativa.
 - Cadastrar, editar e excluir coletivos, pessoas, categorias, eventos, pontos de interesse e usuários.
 - Decidir o que é público: ativar ou desativar registros e autorizar cada contato do coletivo.
+
+### Planejados para a Release 3 (Sprint 3)
+
+- **RF20 / HU21:** relatório de coletivos para a equipe, com indicadores, gráficos e filtros, só com dados agregados.
+- **RF21 / HU22:** página "Saiba mais" organizada em três subgrupos (Casa Paul Singer, Economia Solidária e ITES/IFRJ).
+- **RF22 / HU23:** conteúdo do "Saiba mais" editável pela área administrativa.
+
+Distribuição por release em [Plano do Projeto](Plano-do-Projeto).
 
 ## Não funcionais em destaque
 

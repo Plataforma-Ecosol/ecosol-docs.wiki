@@ -13,11 +13,11 @@ Por que assim:
 
 ## Contexto (C4, nível 1)
 
-![Diagrama de contexto](https://github.com/Plataforma-Ecosol/ecosol-docs/raw/main/docs/documentacao-tecnica/diagramas/c4-nivel1-contexto.png)
+![Diagrama de contexto](https://github.com/Plataforma-Ecosol/ecosol-docs/raw/main/docs/documentacao-tecnica/diagramas/c4-nivel1-contexto.drawio.png)
 
 ## Contêineres (C4, nível 2)
 
-![Diagrama de contêineres](https://github.com/Plataforma-Ecosol/ecosol-docs/raw/main/docs/documentacao-tecnica/diagramas/c4-nivel2-conteineres.png)
+![Diagrama de contêineres](https://github.com/Plataforma-Ecosol/ecosol-docs/raw/main/docs/documentacao-tecnica/diagramas/c4-nivel2-conteineres.drawio.png)
 
 | Contêiner | Tecnologia | Onde roda |
 | --- | --- | --- |

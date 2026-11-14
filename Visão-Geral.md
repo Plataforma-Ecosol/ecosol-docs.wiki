@@ -35,12 +35,19 @@ Esses itens ficam na coluna "Fora do escopo" do quadro e só voltam ao backlog s
 
 ## Próximas entregas
 
-Vindas dos pedidos da Casa Azul, previstas para as Sprints 4 a 6:
+Vindas dos pedidos da Casa Azul. Na Release 3 (Sprint 3, de 16/11 a 27/11/2026):
+
+- Relatório de coletivos para a equipe, com indicadores e gráficos.
+- "Saiba mais" organizado em subgrupos, com conteúdo editável pelo Admin.
+- Publicação em produção.
+
+Continuam no backlog, sem sprint definida:
 
 - E-mail de confirmação de cadastro.
 - Etapas de formação em Economia Solidária por pessoa e cálculo da aptidão do coletivo.
 - E-mail quando o coletivo ficar apto.
 - Página pública de privacidade.
-- Publicação em produção.
+
+O planejamento completo está em [Plano do Projeto](Plano-do-Projeto).
 
 Lista de presença automática, gráficos socioeconômicos e permissões por papel dependem de Spikes antes de virar requisito.

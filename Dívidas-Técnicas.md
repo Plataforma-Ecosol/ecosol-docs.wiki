@@ -38,7 +38,7 @@ Registro das dívidas técnicas (DT) da Plataforma Ecosol: o que foi feito, ou d
 | DT09 | Não há teste de ponta a ponta: as suítes cobrem componentes e endpoints isolados, mas nenhum teste percorre o site como o usuário | Testes | Intencional | Tratamento em andamento | [fe #27](https://github.com/Plataforma-Ecosol/ecosol-frontend/issues/27) |
 | DT10 | As imagens Docker ainda não são publicadas num registry | Infraestrutura e processo | Intencional | Pendente | [be #33](https://github.com/Plataforma-Ecosol/ecosol-backend/issues/33) |
 | DT11 | O bucket de imagens não tem versionamento: foto apagada ou trocada não volta | Infraestrutura e processo | Intencional | Pendente | [be #34](https://github.com/Plataforma-Ecosol/ecosol-backend/issues/34) |
-| DT12 | Modelos de PR e issue e hooks de commit no backend. Os modelos entraram no [be #54](https://github.com/Plataforma-Ecosol/ecosol-backend/pull/54); o repositório ainda não tem hooks | Infraestrutura e processo | Intencional | Tratamento em andamento | [be #32](https://github.com/Plataforma-Ecosol/ecosol-backend/issues/32) |
+| DT12 | Modelos de PR e issue e hooks de commit no backend. Os modelos entraram no [be #54](https://github.com/Plataforma-Ecosol/ecosol-backend/pull/54); o repositório ainda não tem hooks | Infraestrutura e processo | Intencional | Pendente | [be #32](https://github.com/Plataforma-Ecosol/ecosol-backend/issues/32) |
 | DT13 | [Sprints](Sprints) e o [Plano do Projeto](Plano-do-Projeto) ainda mostram a Sprint 3 (16/11 a 27/11) como "Planejada" | Documentação | Não intencional | Pendente | [be #80](https://github.com/Plataforma-Ecosol/ecosol-backend/issues/80) |
 
 ## Detalhes das dívidas abertas

@@ -17,11 +17,11 @@ Registro das dívidas técnicas (DT) da Plataforma Ecosol: o que foi feito, ou d
 | Documentação | 3 | 3 |
 | Design e modelagem (C4) | 1 | 0 |
 | Arquitetura | 1 | 1 |
-| Código | 1 | 1 |
+| Código | 0 | 2 |
 | Banco de dados | 1 | 1 |
 | Testes | 1 | 4 |
 | Infraestrutura e processo | 3 | 1 |
-| **Total** | **13** | **11** |
+| **Total** | **12** | **12** |
 
 ## Dívidas abertas
 
@@ -32,7 +32,6 @@ Registro das dívidas técnicas (DT) da Plataforma Ecosol: o que foi feito, ou d
 | DT03 | O RF22 e a HU23 ainda dizem que o "Saiba mais" é editável pela área administrativa. Em 04/12 a equipe decidiu manter os textos no código do frontend, e o model, a API e a tela do Admin das seções estão sendo removidos | Requisitos | Intencional | Tratamento em andamento | [be #75](https://github.com/Plataforma-Ecosol/ecosol-backend/issues/75) |
 | DT04 | Documento de base legal, retenção e direitos dos titulares (LGPD) em revisão desde a Sprint 2. Sem ele, dado real de pessoa não pode entrar em produção | Documentação | Intencional | Tratamento em andamento | [be #35](https://github.com/Plataforma-Ecosol/ecosol-backend/issues/35) |
 | DT05 | O diagrama de contêineres (C4, nível 2) ainda é o do MVP: não mostra a área da equipe no Next nem a API da equipe (`/api/equipe/`), que só aceita a sessão do Admin | Design e modelagem | Não intencional | Pendente | [be #76](https://github.com/Plataforma-Ecosol/ecosol-backend/issues/76) |
-| DT06 | Os campos de URL do Admin (site do coletivo e da pessoa, link do evento) geravam 13 avisos de remoção do Django 6.0 a cada execução da suíte, e o endereço digitado sem esquema era salvo como `http://` | Código | Não intencional | Tratamento em andamento | [be #77](https://github.com/Plataforma-Ecosol/ecosol-backend/issues/77) |
 | DT07 | O bairro é texto livre: "Centro", "centro" e "Centro " são valores diferentes no banco. As opções de filtro e o Relatório agrupam as grafias na leitura, mas o dado gravado continua duplicado | Banco de dados | Intencional | Pendente | [be #78](https://github.com/Plataforma-Ecosol/ecosol-backend/issues/78) |
 | DT08 | A regra de "mesmo bairro" está escrita duas vezes, nas opções de filtro (`rede/views.py`) e no Relatório (`rede/relatorio.py`), e o módulo do Relatório importa uma função da view pública | Arquitetura | Intencional | Pendente | [be #79](https://github.com/Plataforma-Ecosol/ecosol-backend/issues/79) |
 | DT09 | Não há teste de ponta a ponta: as suítes cobrem componentes e endpoints isolados, mas nenhum teste percorre o site como o usuário | Testes | Intencional | Tratamento em andamento | [fe #27](https://github.com/Plataforma-Ecosol/ecosol-frontend/issues/27) |
@@ -53,8 +52,6 @@ Registro das dívidas técnicas (DT) da Plataforma Ecosol: o que foi feito, ou d
 
 **DT05 · C4 desatualizado.** A Release 3 criou um caminho que o diagrama não mostra: a equipe entra na área da equipe do Next, que chama a API da equipe no Django com o cookie de sessão do Admin. Tratamento: atualizar o `c4-nivel2-conteineres.drawio` e o `.png` no `ecosol-docs`, com a nova relação e a descrição da API da equipe.
 
-**DT06 · Django 6.0.** No Django 5.2, o campo de URL de um formulário sem `assume_scheme` assume `http` e avisa a cada formulário aberto. Tratamento, nesta atividade: um mixin no Admin passa `assume_scheme="https"` (o padrão do Django 6.0), um teste confere todo campo de URL do Admin, e a suíte passa a tratar como erro qualquer aviso de remoção do Django 6.0.
-
 **DT07 · Bairro em texto livre.** O modelo do MVP guarda o bairro como digitado. Tratamento: normalizar na gravação (tirar espaços sobrando e adotar uma grafia por bairro) com uma migration de dados, ou criar uma tabela de bairros.
 
 **DT08 · Regra duplicada.** As duas cópias têm de mudar juntas; se uma mudar sozinha, o filtro e o Relatório passam a discordar sobre o que é o mesmo bairro. Tratamento: levar as regras de texto (`ordem_alfabetica` e o agrupamento de grafias) para um módulo próprio, usado pela API pública e pelo Relatório.
@@ -69,6 +66,7 @@ Registro das dívidas técnicas (DT) da Plataforma Ecosol: o que foi feito, ou d
 
 | DT | Dívida | Tipo | Origem | Situação | Tarefa |
 | --- | --- | --- | --- | --- | --- |
+| DT06 | Os campos de URL do Admin (site do coletivo e da pessoa, link do evento) geravam 13 avisos de remoção do Django 6.0 a cada execução da suíte, e o endereço digitado sem esquema era salvo como `http://` | Código | Não intencional | Tratada (16/12/2026) | [be #82](https://github.com/Plataforma-Ecosol/ecosol-backend/pull/82) |
 | DT14 | A Wiki dizia que as issues ficam no repositório privado `ecosol-gestao` ([decisão 7](Decisões-Técnicas) e [Arquitetura](Arquitetura)), citava só dois testes de LGPD no CI e tratava as fontes de todos os diagramas como `.dot` | Documentação | Não intencional | Tratada (16/12/2026) | [be #80](https://github.com/Plataforma-Ecosol/ecosol-backend/issues/80) |
 | DT15 | Testes que passavam com o código errado, e a suíte não isolava o storage de arquivos | Testes | Não intencional | Tratada | [be #12](https://github.com/Plataforma-Ecosol/ecosol-backend/pull/12) |
 | DT16 | Os testes do Admin não pegavam as regressões que diziam cobrir | Testes | Não intencional | Tratada | [be #6](https://github.com/Plataforma-Ecosol/ecosol-backend/pull/6) |

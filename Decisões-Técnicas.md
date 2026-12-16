@@ -42,6 +42,7 @@ Registro das principais decisões de arquitetura e de processo. As cinco primeir
 
 - **Decisão:** o quadro Scrum saiu do Trello e foi para um GitHub Project da organização, com as issues no repositório privado `ecosol-gestao`.
 - **Motivo:** issues, PRs e quadro no mesmo lugar, com automações (PR ligado move a issue para Code Review; merge move para Concluído).
+- **Atualização:** as issues saíram do `ecosol-gestao`. Hoje há um quadro por repositório de código, e as issues ficam no próprio `ecosol-backend` e no `ecosol-frontend`, ao lado dos PRs (ver [Processo Scrum](Processo-Scrum)).
 
 ## 8. Repositório próprio para a documentação (09/11/2026)
 

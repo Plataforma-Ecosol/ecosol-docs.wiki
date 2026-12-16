@@ -26,7 +26,7 @@ Por que assim:
 | Banco de dados | PostgreSQL | Supabase |
 | Armazenamento de imagens | Supabase Storage (compatível com S3) | Supabase |
 
-O mapa usa Leaflet com o OpenStreetMap e roda no navegador. As fontes dos diagramas (`.dot`) estão em [ecosol-docs](https://github.com/Plataforma-Ecosol/ecosol-docs/tree/main/docs/documentacao-tecnica/diagramas).
+O mapa usa Leaflet com o OpenStreetMap e roda no navegador. As fontes dos diagramas (`.drawio` para o C4, `.dot` para o diagrama de classes e o modelo lógico) estão em [ecosol-docs](https://github.com/Plataforma-Ecosol/ecosol-docs/tree/main/docs/documentacao-tecnica/diagramas).
 
 ## Repositórios
 
@@ -36,6 +36,6 @@ O mapa usa Leaflet com o OpenStreetMap e roda no navegador. As fontes dos diagra
 | [ecosol-frontend](https://github.com/Plataforma-Ecosol/ecosol-frontend) | Portal público em Next.js |
 | [ecosol-infra](https://github.com/Plataforma-Ecosol/ecosol-infra) | Docker Compose que sobe os três serviços |
 | [ecosol-docs](https://github.com/Plataforma-Ecosol/ecosol-docs) | Documentação técnica e esta Wiki |
-| `ecosol-gestao` (privado) | Issues do quadro Scrum |
+| `ecosol-gestao` (privado) | Issues do primeiro quadro no GitHub Projects. Hoje as issues ficam no `ecosol-backend` e no `ecosol-frontend` |
 
 Ver também [Modelo de dados](Modelo-de-Dados) e [Decisões técnicas](Decisões-Técnicas).

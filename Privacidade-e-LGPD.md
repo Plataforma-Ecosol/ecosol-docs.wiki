@@ -12,10 +12,12 @@ O cadastro reúne dados pessoais e sensíveis, como cor/raça, identidade de gê
 
 ## Garantia automática
 
-Dois testes rodam no CI de todo PR do backend:
+Quatro verificações rodam no CI de todo PR do backend:
 
 1. A resposta da API não traz contato sem autorização, endereço nem dado sensível.
 2. A listagem do Admin não usa nenhum campo sensível como coluna, filtro ou busca.
+3. O Relatório da equipe não traz dado de membro, nem pela chave nem pelo valor ([be #68](https://github.com/Plataforma-Ecosol/ecosol-backend/pull/68)).
+4. Toda rota da API da equipe exige a sessão de alguém da equipe e responde sem cache ([be #69](https://github.com/Plataforma-Ecosol/ecosol-backend/pull/69)).
 
 Qualquer mudança que exponha um campo sensível quebra a suíte antes de chegar à `staging`.
 

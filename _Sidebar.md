@@ -19,6 +19,7 @@
 - [Modelo de dados](Modelo-de-Dados)
 - [Privacidade e LGPD](Privacidade-e-LGPD)
 - [Decisões técnicas](Decisões-Técnicas)
+- [Dívidas técnicas](Dívidas-Técnicas)
 
 **Equipe**
 

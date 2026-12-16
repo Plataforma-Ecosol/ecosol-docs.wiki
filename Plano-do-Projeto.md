@@ -91,7 +91,7 @@ Capacidade de referência: a Sprint 1 entregou 43 pontos. A Sprint 3 soma cerca 
 
 - O acesso restrito do relatório (be #58 e fe #66) depende do Spike be #24, por isso ele entrou na sprint.
 - O consumo do conteúdo pela página (fe #75) depende do endpoint público das seções (be #63).
-- O indicador de coletivos aptos, citado em be #56, depende do cálculo de aptidão (be #28), que continua no backlog. Ele fica fora do RF20 nesta release.
+- O indicador de coletivos aptos, citado em be #56, depende do cálculo de aptidão (be #28), que continua no backlog. Na API (be #71) ele entrou como indicador provisório, que conta os coletivos com pelo menos 3 pessoas cadastradas. A troca pela regra definitiva está em [Dívidas técnicas](Dívidas-Técnicas) (DT01).
 - O feriado de 20/11 cai dentro da sprint.
 
 ### Backlog para as próximas releases

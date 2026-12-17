@@ -20,6 +20,7 @@
 - [Privacidade e LGPD](Privacidade-e-LGPD)
 - [Decisões técnicas](Decisões-Técnicas)
 - [Dívidas técnicas](Dívidas-Técnicas)
+- [Testes](Testes)
 
 **Equipe**
 
